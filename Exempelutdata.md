@@ -1,4 +1,4 @@
-~/Dropbox/code/lyftplan> python3 lyftplan.py 
+`~/Dropbox/code/lyftplan> python3 lyftplan.py `
 
     KB  : Knäböj (bredböj)               : 30x3, 40x3, 40x3, 40x3, 40x3, 40x3, 40x3, 40x3
     Långsam ned
