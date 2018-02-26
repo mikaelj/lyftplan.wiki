@@ -1,4 +1,4 @@
-$ cat program.py
+Innehållet i `program.py`:
 
     from lyftplan import *
 
@@ -18,7 +18,7 @@ $ cat program.py
 
     print_lines(pass_a)
 
-$ python3 program.py `
+Körning av `program.py`:
 
     KB  : Knäböj (bredböj)               : 30x3, 40x3, 40x3, 40x3, 40x3, 40x3, 40x3, 40x3
     Långsam ned
