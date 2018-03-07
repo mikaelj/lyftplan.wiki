@@ -1,4 +1,4 @@
-´$ python3 main.py johanna´
+`$ python3 main.py johanna`
 
                         Exterminate!
                        /
@@ -50,5 +50,4 @@
     Bänkpress (pekfinger, stopp)    60.0 x 1 (2018-03-05), 62.5 x 2 (2018-03-05), 55.0 x 4 (2018-03-05), 50.0 x 5 (2018-03-05), 40.0 x 8 (2018-03-05)
     Marklyft (semisumo)             80.0 x 5 (2018-03-05)
     Axlar (Militärpress)            20.0 x 8 (2018-03-05)
-
-´$´
+`$`
